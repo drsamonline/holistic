@@ -6,7 +6,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="holistic — Eight traditions, one quiet app — numerology, sun-sign astrology, lunar phase and biorhythm. Offline, private, 92 KB, zero network requests." width="100%">
+  <img src="assets/readme/card.svg" alt="holistic: Eight traditions, one quiet app - numerology, sun-sign astrology, lunar phase and biorhythm. Offline, private, 92 KB, zero network requests." width="100%">
 </p>
 <!-- visual:end -->
 
