@@ -206,3 +206,13 @@ Free, offline, accountless — and staying that way. Nothing here is gated: no a
 Built as a reflective exercise, and shared in case it is useful to someone else.
 
 > Not a medical device. If you are struggling with your mental health, please speak to a qualified professional.
+
+## Tests
+
+`node test-node.js` runs the suite in one go and prints the total, which is the number this
+section states:
+
+```
+node test-node.js
+79 passed, 0 failed
+```
