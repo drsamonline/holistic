@@ -2,7 +2,7 @@
    Cache-first for the app shell. The app makes no network requests at
    runtime, so this exists only to make the first load survive offline. */
 
-const VERSION = 'holistic-v2.7.1';
+const VERSION = 'holistic-v2.7.2';
 const SHELL = [
   './',
   './index.html',
@@ -12,7 +12,12 @@ const SHELL = [
   './assets/js/core.js',
   './assets/js/ui.js',
   './assets/js/app.js',
-  './assets/icon.svg'
+  './assets/icon.svg',
+  './assets/icon-192.png',
+  './assets/upi-qr.svg',
+  './assets/js/share.js',
+  './assets/js/export.js',
+  './assets/js/support.js'
 ];
 
 self.addEventListener('install', (event) => {
